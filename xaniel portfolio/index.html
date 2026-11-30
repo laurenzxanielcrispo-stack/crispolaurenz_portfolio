@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio of Laurenz Xaniel Crispo">
+    <title>Laurenz Xaniel Crispo | My Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">XANIEL<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#personal-info">Personal Info</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>I'm <span>Laurenz Xaniel Crispo</span></h1>
+
+            <h2>BS Information Technology Student</h2>
+
+            <p class="hero-description">
+                I am a creative and passionate individual interested in
+                technology, web development, graphic design, and video editing.
+                I enjoy learning new skills and creating meaningful digital projects.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">About Me</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <!-- PROFILE IMAGE -->
+        <div class="hero-image">
+            <div class="profile-circle">
+                <img
+                    src="./images/xaniel%20pogi.jpg"
+                    alt="Laurenz Xaniel Crispo"
+                    class="profile-photo"
+                >
+            </div>
+
+            <div class="circle-decoration"></div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+
+        <div class="section-heading">
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-text">
+                <h3>Who Am I?</h3>
+
+                <p>
+                    My name is Laurenz Xaniel Crispo, and I am a
+                    Bachelor of Science in Information Technology student.
+                    I am passionate about technology, creativity, and
+                    developing my skills in different areas.
+                </p>
+
+                <p>
+                    Aside from studying IT, I also enjoy graphic design,
+                    video editing, and creating digital content.
+                    I believe that learning and practicing new skills
+                    will help me grow personally and professionally.
+                </p>
+            </div>
+
+            <div class="about-details">
+
+                <div class="detail-card">
+                    <span>Full Name</span>
+                    <h3>Laurenz Xaniel Crispo</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>Course</span>
+                    <h3>BS Information Technology</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>Year Level</span>
+                    <h3>2nd Year College</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>Location</span>
+                    <h3>Philippines</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PERSONAL INFORMATION SECTION -->
+    <section id="personal-info" class="section personal-section">
+
+        <div class="section-heading">
+            <h2>Personal <span>Information</span></h2>
+        </div>
+
+        <div class="personal-container">
+
+            <!-- BASIC INFORMATION CARD -->
+            <button
+                type="button"
+                class="personal-card personal-card-button"
+                data-modal="basicModal"
+            >
+                <div class="personal-card-header">
+
+                    <div class="personal-icon">👤</div>
+
+                    <div class="personal-card-title">
+                        <span>Basic Information</span>
+                        <h3>Click to view details</h3>
+                    </div>
+
+                    <div class="click-indicator">
+                        <span>↗</span>
+                    </div>
+
+                </div>
+            </button>
+
+            <!-- ADDITIONAL INFORMATION CARD -->
+            <button
+                type="button"
+                class="personal-card personal-card-button"
+                data-modal="additionalModal"
+            >
+                <div class="personal-card-header">
+
+                    <div class="personal-icon">✨</div>
+
+                    <div class="personal-card-title">
+                        <span>Additional Information</span>
+                        <h3>Click to view details</h3>
+                    </div>
+
+                    <div class="click-indicator">
+                        <span>↗</span>
+                    </div>
+
+                </div>
+            </button>
+
+            <!-- DREAMS CARD -->
+            <button
+                type="button"
+                class="personal-card personal-card-button"
+                data-modal="dreamsModal"
+            >
+                <div class="personal-card-header">
+
+                    <div class="personal-icon">🌟</div>
+
+                    <div class="personal-card-title">
+                        <span>Dreams</span>
+                        <h3>Click to view details</h3>
+                    </div>
+
+                    <div class="click-indicator">
+                        <span>↗</span>
+                    </div>
+
+                </div>
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- BASIC INFORMATION POPUP -->
+    <div class="personal-modal" id="basicModal" aria-hidden="true">
+        <div class="personal-modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="basicModalTitle">
+
+            <button class="modal-close" type="button" aria-label="Close">&times;</button>
+
+            <div class="section-heading">
+                <h2 id="basicModalTitle">Basic <span>Information</span></h2>
+            </div>
+
+            <div class="personal-details">
+
+                <div class="info-row">
+                    <span>Full Name</span>
+                    <p>Laurenz Xaniel Crispo</p>
+                </div>
+
+                <div class="info-row">
+                    <span>Nickname</span>
+                    <p>Daniel Padilla</p>
+                </div>
+
+                <div class="info-row">
+                    <span>Age</span>
+                    <p>19</p>
+                </div>
+
+                <div class="info-row">
+                    <span>Birthday</span>
+                    <p>July 11, 2007</p>
+                </div>
+
+                <div class="info-row">
+                    <span>Gender</span>
+                    <p>Male</p>
+                </div>
+
+                <div class="info-row">
+                    <span>Nationality</span>
+                    <p>Filipino</p>
+                </div>
+
+                <div class="info-row">
+                    <span>Address / Location</span>
+                    <p>Philippines</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ADDITIONAL INFORMATION POPUP -->
+    <div class="personal-modal" id="additionalModal" aria-hidden="true">
+        <div class="personal-modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="additionalModalTitle">
+
+            <button class="modal-close" type="button" aria-label="Close">&times;</button>
+
+            <div class="section-heading">
+                <h2 id="additionalModalTitle">Additional <span>Information</span></h2>
+            </div>
+
+            <div class="personal-details">
+                <p>🍵 Matcha lover</p>
+                <p>💢 Period cramps hater</p>
+                <p>💗 Kinikilig sa Jeolee</p>
+                <p>🎧 Listening to Clairo with my wired earphones</p>
+                <p>🚫 Against Pax Silica</p>
+                <p>🏓 Mahilig mag-pickleball</p>
+                <p>📰 Politically aware</p>
+                <p>🐶 Dog lover</p>
+                <p>❤️ The most caring guy in the world</p>
+                <p>🎤 Manonood ng Ahon 17: Loonie vs. Mhot</p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- DREAMS POPUP -->
+    <div class="personal-modal" id="dreamsModal" aria-hidden="true">
+        <div class="personal-modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="dreamsModalTitle">
+
+            <button class="modal-close" type="button" aria-label="Close">&times;</button>
+
+            <div class="section-heading">
+                <h2 id="dreamsModalTitle">My <span>Dreams</span></h2>
+            </div>
+
+            <div class="personal-details">
+                <p>💍 Pakasalan si Liza Soberano</p>
+                <p>👑 Maging Presidente ng Pilipinas</p>
+                <p>✈️ Makasama sa paglipad ang mga kaibigan ko</p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+
+        <div class="section-heading">
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>
+                    Creating simple and responsive websites using
+                    HTML, CSS, and JavaScript.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>Graphic Design</h3>
+                <p>
+                    Designing posters, logos, social media graphics,
+                    and other creative materials.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎬</div>
+                <h3>Video Editing</h3>
+                <p>
+                    Editing videos for advertisements, social media,
+                    and other digital content.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+
+        <div class="section-heading">
+            <p>LET'S CONNECT</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-content">
+
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+
+                <p>
+                    Thank you for visiting my portfolio!
+                    If you have questions, opportunities,
+                    or would like to connect, feel free to contact me.
+                </p>
+
+                <div class="contact-item">
+                    <span>📧</span>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:your.email@example.com">
+                            laurenzxaniel.crispo@cvsu.edu.ph
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>📍</span>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Philippines</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>🌐</span>
+                    <div>
+                        <h4>Facebook</h4>
+                        <a href="https://www.facebook.com/leinez.xnl"
+                           target="_blank" rel="noopener noreferrer">
+                            Visit my Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <input type="text" id="name"
+                    placeholder="Your Name" required>
+
+                <input type="email" id="email"
+                    placeholder="Your Email" required>
+
+                <textarea id="message" rows="6"
+                    placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn btn-primary">
+                    Send Message
+                </button>
+
+                <p id="formMessage" class="form-message"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © <span id="year"></span>
+            Laurenz Xaniel Crispo. All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
